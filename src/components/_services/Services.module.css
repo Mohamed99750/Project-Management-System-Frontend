@@ -1,0 +1,102 @@
+.servicesSection {
+    color: #e0e0e0;
+    padding: 3rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #ffd700;
+    margin-bottom: 1rem;
+    animation: slideIn 1.2s forwards;
+    position: relative;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.title::after,
+.title::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30%;
+    height: 4px;
+    background-color: #ffd700;
+}
+
+.title::before {
+    top: 100%;
+    margin-top: 8px;
+}
+
+.title::after {
+    top: 100%;
+    margin-top: 16px;
+}
+
+.serviceCard {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 50px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    background-color: #1e1e1e; 
+    width: 100%; 
+    max-width: 350px; 
+    box-shadow: 0 4px 20px rgba(6, 182, 212, 0.5); 
+}
+
+.serviceCard:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(6, 182, 212, 0.7); 
+}
+
+.serviceCardImg {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.cardTitle {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffd700;
+    margin-top: 1rem;
+}
+
+.cardText {
+    font-size: 1rem;
+    color: #e0e0e0;
+    padding: 0 1rem 1rem;
+}
+
+@media (max-width: 768px) {
+    .servicesSection {
+        padding: 2rem 1rem;
+        gap: 1rem;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+
+    .serviceCard {
+        margin-top: 20px;
+    }
+
+    .cardTitle {
+        font-size: 1.3rem;
+    }
+
+    .cardText {
+        font-size: 0.9rem;
+    }
+}

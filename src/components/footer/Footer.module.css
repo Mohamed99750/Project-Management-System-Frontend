@@ -1,0 +1,47 @@
+.footer {
+    background-color: #1c1c1e;
+    color: #f1f1f1;
+    padding: 30px 0;
+    font-family: "Arial", sans-serif;
+}
+
+.footerSection {
+    margin-bottom: 20px;
+}
+
+.footerHeading {
+    font-size: 18px;
+    color: #ffd700;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.footerText {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.socialIcons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.icon {
+    color: #ffd700;
+    font-size: 20px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon:hover {
+    color: #f1f1f1;
+    transform: scale(1.2);
+}
+
+.footerCopyright {
+    font-size: 13px;
+    color: #a1a1a1;
+    margin-top: 15px;
+}

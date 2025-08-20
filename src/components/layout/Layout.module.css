@@ -1,0 +1,136 @@
+.dashboardContainer { 
+    display: flex;
+    height: 100vh;
+    margin:0;
+    padding: 0;
+  
+  }
+  
+  .sidebar {
+    background-color: #343a40;
+    color: #fff;
+    width: 80px;
+    padding-top: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    box-shadow: 2px 0px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: width 0.3s ease;
+  }
+  
+  .sidebar.expanded {
+    width: 250px;
+  }
+  
+  .toggleSidebarButton {
+    font-size: 1.8rem;
+    color: #fff;
+    background: none;
+    border: none;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 1;
+  }
+  
+  .navLink {
+    color: #fff;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s ease;
+  }
+  
+  .navLinkIcon {
+    margin-right: 10px;
+    font-size: 1.5rem;
+  }
+  
+  .navLinkText {
+    display: none;
+  }
+  
+  .sidebar.expanded .navLinkText {
+    display: inline;
+  }
+  
+  .navLink:hover {
+    color: rgba(6, 182, 212);
+  }
+  
+  .navLink:focus {
+    color: rgba(6, 182, 212);
+  }
+  
+  .contentContainer {
+    margin-left: 80px;
+    /* padding: 20px;  */
+    flex-grow: 1;
+    transition: margin-left 0.3s ease;
+  }
+  
+  .contentContainerShifted {
+    margin-left: 250px;
+  }
+  
+  .navbarCustom {
+    background-color: #343a40;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .navbarBrand {
+    font-weight: bold;
+    font-size: 1.25rem;
+    color: #fff;
+  }
+  
+  .ml-auto {
+    margin-left: auto;
+    display: flex;
+    gap: 20px;
+  }
+  
+  
+  .logoutButton {
+    background-color: #e63946;
+    color: #ffffff;
+    padding: 0.4rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .logoutButton:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(230, 57, 70, 0.8);
+  }
+  
+  @media (max-width: 768px) {
+    .sidebar {
+      width: 60px;
+    }
+  
+    .sidebar.expanded {
+      width: 200px;
+    }
+  
+    .contentContainer {
+      margin-left: 60px;
+    }
+  
+    .dashboardContainer {
+      flex-direction: column;
+    }
+  }
+  

@@ -1,0 +1,135 @@
+/* AuthForm.module.css */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+
+
+
+.form {
+    align-items: center;
+    width: 100% !important;
+    max-width: 1200px !important;
+    min-width: 300px; /* Set a fallback min-width */
+    background-color: #1e1e1e;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(6, 182, 212, 0.5);
+    box-sizing: border-box;
+}
+
+
+.formGroup {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.input,
+.textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #06b6d4;
+    border-radius: 6px;
+    background-color: #121212;
+    color: #e0e0e0;
+    transition: all 0.3s ease;
+    outline: none;
+    margin-bottom: 5px;
+}
+
+.input:focus,
+.textarea:focus {
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.8);
+    transform: scale(1.02);
+}
+
+.submitButton {
+    background-color: #06b6d4;
+    color: #1e1e1e;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.submitButton:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(6, 182, 212, 0.8);
+}
+
+.error {
+    color: #ff4d4d;
+    font-size: 0.9rem;
+    position: absolute;
+    bottom: -1.2rem;
+    left: 5px;
+}
+
+.link {
+    color: #06b6d4;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.formTitle {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+@media (max-width: 1024px) {
+    /* Slightly smaller max width on medium to large screens */
+    .form {
+        max-width: 900px; /* Make it slightly smaller but still wide */
+    }
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .form {
+        padding: 1.5rem;
+        max-width: 600px; /* Make it smaller on tablets */
+    }
+
+    .formTitle {
+        font-size: 1.8rem; /* Slightly smaller title for smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .form {
+        padding: 1.2rem;
+        max-width: 90%; /* Form takes up 90% of the screen width on smaller screens */
+    }
+
+    .formTitle {
+        font-size: 1.5rem; /* Even smaller title on mobile */
+    }
+
+    .input,
+    .textarea {
+        padding: 0.7rem; /* Reduce input padding for smaller screens */
+    }
+
+    .submitButton {
+        padding: 0.6rem 1.2rem; /* Smaller button on mobile */
+    }
+}

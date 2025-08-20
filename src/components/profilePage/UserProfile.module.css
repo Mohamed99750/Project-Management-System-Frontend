@@ -1,0 +1,104 @@
+/* ProfilePage.module.css */
+.profileContainer {
+  margin-top: 2rem;
+  padding: 1rem;
+}
+
+.profileCard {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(6, 182, 212, 0.5);
+}
+
+.cardHeader {
+  background-color: #1e1e1e;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 8px 8px 0 0;
+}
+
+.avatar {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.registrationDate {
+  color: #e0e0e0;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #06b6d4;
+  border-radius: 6px;
+  /* background-color: #121212; */
+  color: #121212;
+  transition: all 0.3s ease;
+}
+
+
+.label{
+  color: white !important;
+}
+.input:focus {
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.8);
+}
+
+.submitButton {
+  background-color: #06b6d4;
+  color: #1e1e1e;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.submitButton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(6, 182, 212, 0.8);
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 10px;
+}
+
+.cancelButton {
+  background-color: #555;
+}
+
+.cancelButton:hover {
+  background-color: #888;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .profileCard {
+      padding: 1rem;
+  }
+
+  .avatar {
+      width: 100px;
+      height: 100px;
+  }
+
+  .input {
+      padding: 0.7rem;
+  }
+
+  .submitButton {
+      padding: 0.6rem 1.2rem;
+  }
+}
